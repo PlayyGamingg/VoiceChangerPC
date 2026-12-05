@@ -1,0 +1,22 @@
+HƯỚNG DẪN
+
+A) Tạo file cài đặt (KHÔNG cần Python trên máy bạn)
+1. Trong repo GitHub "Voice", tạo thư mục pc/ và đặt vào đó:
+   - voice_changer.py, requirements.txt
+   - thư mục installer/ (gồm setup.iss và install_vbcable.ps1)
+2. Đặt file .github/workflows/build-windows.yml vào .github/workflows/ ở GỐC repo.
+3. Commit, vào tab Actions, chạy "Build Windows Installer", chờ 5-8 phút.
+4. Khi xanh, tải VoiceChanger-Setup trong Artifacts. Đó là file VoiceChanger_Setup.exe.
+
+B) Cài đặt trên máy Windows
+1. Chạy VoiceChanger_Setup.exe, chọn Yes ở hộp thoại quyền admin.
+2. Installer tự tải VB-CABLE từ trang chính thức VB-Audio và cài.
+3. Khi hộp thoại của VB-CABLE hiện ra, bấm "Install Driver" (và Install nếu Windows hỏi).
+   Đây là bước duy nhất cần bạn bấm, vì Windows không cho cài driver âm thanh hoàn toàn ngầm.
+4. Khởi động lại máy nếu được yêu cầu.
+
+C) Dùng
+1. Mở Voice Changer, chọn micro thật, đầu ra chọn "CABLE Input".
+2. Bấm "Tự động khớp giọng", nói 3 giây, rồi bấm BẮT ĐẦU.
+3. OBS: thêm Audio Input Capture, chọn "CABLE Output". Tắt micro gốc trong OBS.
+4. Game: chọn micro là "CABLE Output" trong phần cài đặt âm thanh.
