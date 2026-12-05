@@ -13,9 +13,6 @@ Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
 
-[Languages]
-Name: "vietnamese"; MessagesFile: "compiler:Languages\Default.isl"
-
 [Files]
 Source: "..\dist\VoiceChanger.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "install_vbcable.ps1"; DestDir: "{tmp}"; Flags: deleteafterinstall
@@ -25,6 +22,5 @@ Name: "{group}\Voice Changer"; Filename: "{app}\VoiceChanger.exe"
 Name: "{autodesktop}\Voice Changer"; Filename: "{app}\VoiceChanger.exe"
 
 [Run]
-; Cài VB-CABLE (tải từ trang chính thức, kiểm tra checksum). Người dùng bấm "Install Driver" một lần.
-Filename: "powershell.exe"; Parameters: "-NoProfile -ExecutionPolicy Bypass -File ""{tmp}\install_vbcable.ps1"""; StatusMsg: "Đang cài VB-CABLE..."; Flags: runhidden waituntilterminated
-Filename: "{app}\VoiceChanger.exe"; Description: "Mở Voice Changer"; Flags: postinstall nowait skipifsilent
+Filename: "powershell.exe"; Parameters: "-NoProfile -ExecutionPolicy Bypass -File ""{tmp}\install_vbcable.ps1"""; StatusMsg: "Installing VB-CABLE..."; Flags: runhidden waituntilterminated
+Filename: "{app}\VoiceChanger.exe"; Description: "Launch Voice Changer"; Flags: postinstall nowait skipifsilent
